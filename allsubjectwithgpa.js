@@ -1,6 +1,6 @@
 const subject = ["Bangla", "English", "Mathematics", "Global Studies", "Religion", "ICT", "Physics", "Chemistry", "Biology", "Higher Mathematics"];
 
-let marks = [78,59,67,89,76,98,65,78,80,60];
+let marks = [78,69,67,89,86,98,65,78,80,80];
 
 const subjectWiseMark ={
 name: subject,
@@ -50,12 +50,11 @@ for( let i = 0; i < subject.length;i++){
     break;
 }
 
-console.log(singleSubject, subjectMark)
-console.log(`GPA: ${pointForMark} , Grade: ${gradeForSubject}`)
+console.log(singleSubject, subjectMark, `GPA: ${pointForMark} , Grade: ${gradeForSubject}`)
 }
-console.log(pointForMark)
+console.log(`4th subject point ${pointForMark}`)
 const fourthSubjectBonus = pointForMark-2;
-console.log(fourthSubjectBonus)
+console.log(`4th subject point bonus ${fourthSubjectBonus}`)
 const totalPoint = sumPoint-2;
 const totalGPA = totalPoint/9;
 let avaregeGrade = "";
@@ -67,16 +66,16 @@ switch (true) {
   case totalGPA <= 4.99 && totalGPA >= 4:
     grade = "A";
     break;
-    case totalGPA<= 3.9 && totalGPA >= 3.5:
+    case totalGPA<= 3.99 && totalGPA >= 3.50:
     grade = "A-";
     break;
-    case totalGPA <= 3.49 && totalGPA >= 3:
+    case totalGPA <= 3.49 && totalGPA >= 3.00:
     grade = "B";
     break;
-    case totalGPA <= 2.99 && totalGPA >= 2.5:
+    case totalGPA <= 2.99 && totalGPA >= 2.50:
     grade = "c";
     break;
-    case totalGPA <= 2.49 && totalGPA <= 2:
+    case totalGPA <= 2.49 && totalGPA <= 2.00:
     grade = "D";
     break;
 
